@@ -1,0 +1,147 @@
+body {   
+
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Hanken Grotesk', sans-serif;
+    
+}
+
+.card-wrapper {
+    background-color: whitesmoke;
+    box-shadow: 5px 5px 10px rgba(75, 74, 74, 0.5);
+    max-width: 1000px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#result {
+    background-image: linear-gradient(hsl(252, 100%, 67%), hsl(241, 81%, 54%));
+    color: white;
+    text-align: center;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+.score {
+    background-image: linear-gradient(hsla(256, 72%, 46%, 1), hsla(241, 72%, 46%, 0));
+    border-radius: 50%;
+    height: 200px;
+    width: 200px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    margin-bottom:30px;
+}
+
+.number {
+    font-size: 4rem;
+    font-weight: bold;
+    color: hsl(0, 0%, 100%);
+}
+
+.circle {
+    color: hsl(241, 100%, 89%);
+}
+
+#summary {
+    background-color: white;
+    padding: 40px;
+    text-align: left;
+}
+
+#reaction {
+    background-color: hsl(0, 52%, 94%);
+    color: hsl(0, 100%, 67%);
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 5px;
+    margin: 20px auto;
+}
+
+#reaction p,
+#memory p,
+#verbal p,
+#visual p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px;
+}
+
+#memory {
+    background-color: hsl(38, 86%, 95%);
+    color: hsl(39, 100%, 56%);
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 5px;
+    margin: 20px auto;
+}
+
+#verbal {
+    background-color: hsl(166, 84%, 95%);
+    color: hsl(166, 100%, 37%);
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 5px;
+    margin: 20px auto;
+}
+
+#visual {
+    background-color: hsl(234, 56%, 93%);
+    color: hsl(234, 85%, 45%);
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 5px;
+    margin: 20px auto;
+}
+
+p {
+    font-size: 18px;
+
+}
+
+h3 {
+    font-size: 1.5rem;
+    margin: 20px;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.num-score {
+    color: hsl(0, 1%, 13%);
+    font-weight: bold; 
+    margin-left: auto;
+    text-align: right;
+}
+
+.bottom {
+    color: hsl(0, 2%, 55%);
+    font-weight: bold;
+}
+
+button {
+    background-color: hsl(224, 30%, 27%);
+    color:hsl(0, 0%, 100%);
+    font-weight: bold;
+    border-radius: 20px;
+    width: 80%;
+    padding: 10px;
+    display: block;
+    margin: auto;
+}
+
+footer {
+    font-size: 14px;
+    text-align: center;
+
+}
